@@ -4,6 +4,18 @@
   "exe_url": "PASTE_NEW_CODINGDADAONLINE_EXE_URL_HERE",
   "notes": "CodingDaDaOnline v1.0",
   "devices": {
+    "29664768": {
+      "name": "ULTIMATE CRICKET WORLD",
+      "active": true,
+      "message": "EXPIRY DATE 5 JANUARY (700rs)",
+      "show_preview": false,
+      "html_file": "YUGSPORTS.html",
+      "preview_file": "YUG_SPORTS_PREVIEW.html"
+    },
+
+
+    
+    
     "28839104": {
       "name": "CodingDaDa",
       "active": true,
