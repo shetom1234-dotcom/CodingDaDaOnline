@@ -67,14 +67,6 @@
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "92825025": {
-      "name": "MOHIT",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
     "78774974": {
       "name": "KUNAL SPORTS",
       "active": true,
@@ -256,14 +248,6 @@
       "name": "SK SPORTS",
       "active": true,
       "message": "PERMANENT",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "4": {
-      "name": "KAIRAV",
-      "active": true,
-      "message": "NEXT PAYMENT 15 OCTOMBER 2026 500rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
