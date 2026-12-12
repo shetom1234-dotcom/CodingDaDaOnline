@@ -31,7 +31,14 @@
       "show_preview": false
     },
 
-    
+      "76936416": {
+      "name": "GOLDEN",
+      "active": true,
+      "message": "EXPIRY 1 JAN 2027 (1000 rs)",
+      "show_preview": false
+    },
+
+
 
 
     
@@ -233,14 +240,6 @@
       "name": "BABU",
       "active": true,
       "message": "babu ",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "23801925": {
-      "name": "JUNNON",
-      "active": true,
-      "message": "PERMANENT",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
