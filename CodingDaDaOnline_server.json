@@ -23,9 +23,19 @@
       "message": "EXPIRY DATE 28 December (700rs)",
       "show_preview": false
     },
+      "23801925": {
+      "name": "JUNNON",
+      "active": true,
+      "message": "PERMANENT",
+      "show_preview": false,
+      "html_file": "CRICKET_GLOW.html.html",
+      "preview_file": "CRICKET_GLOW_P.html"
+    },
 
     
 
+
+    
     
     "28839104": {
       "name": "CodingDaDa",
