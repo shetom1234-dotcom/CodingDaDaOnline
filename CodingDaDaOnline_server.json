@@ -9,12 +9,23 @@
       "active": true,
       "message": "EXPIRY DATE 5 JANUARY (700rs)",
       "show_preview": false,
-      "html_file": "YUGSPORTS.html",
-      "preview_file": "YUG_SPORTS_PREVIEW.html"
+    },
+      "09486489": {
+      "name": "YUG SPORTS",
+      "active": true,
+      "message": "REFUND 4500 and from january monthly st 600 rs per month",
+      "show_preview": false,
+    },
+    
+     "44473096": {
+      "name": "KAIRAV BHAI",
+      "active": true,
+      "message": "EXPIRY DATE 28 December (700rs)",
+      "show_preview": false,
     },
 
-
     
+
     
     "28839104": {
       "name": "CodingDaDa",
@@ -42,14 +53,6 @@
     },
     "94084020": {
       "name": "GYAN",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "09486489": {
-      "name": "YUG SPORTS",
       "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
@@ -216,142 +219,7 @@
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "04381615": {
-      "name": "MINI",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "93670125": {
-      "name": "MINI",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "85404690": {
-      "name": "MINI",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "63547322": {
-      "name": "MINI",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "60337370": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "89352019": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "22882325": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "77915312": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "71814972": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "74308197": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "57896475": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "21105132": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "69192205": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "69801363": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "22669326": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "75248033": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "67538600": {
-      "name": "MINI",
-      "active": true,
-      "message": "CONMPKETE 1K SUBSCRIBERS FAST FOR NEXT NEW SCOREBOARD",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
+   
     "48767734": {
       "name": "uttam",
       "active": true,
@@ -407,14 +275,6 @@
       "show_preview": false,
       "html_file": "CRICSPOKEN.html.html",
       "preview_file": "CRICSPOKEN.html_P.html"
-    },
-    "44473096": {
-      "name": "KAIRAV BHAI",
-      "active": true,
-      "message": "EXPIRY 15 september",
-      "show_preview": false,
-      "html_file": "KAIRAV_BHAI.html",
-      "preview_file": "KAIRAV_BHAI_PREVIEW.html"
     },
     "08036577": {
       "name": "UTV NEWS",
