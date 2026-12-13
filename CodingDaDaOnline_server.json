@@ -37,6 +37,12 @@
       "message": "EXPIRY 1 JAN 2027 (1000 rs)",
       "show_preview": false
     },
+    "18984140": {
+      "name": "COMBOX_JUNNON",
+      "active": true,
+      "message": "PERMANET",
+      "show_preview": false
+    },
 
 
 
@@ -127,14 +133,6 @@
       "name": "CODING DADA ONLINE",
       "active": true,
       "message": "SUBSCRIBE CODING DADA ONLINE on youtube for Better Free Cricket scoreboard ",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "18984140": {
-      "name": "DW",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
