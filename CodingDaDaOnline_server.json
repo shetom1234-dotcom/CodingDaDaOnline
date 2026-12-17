@@ -55,7 +55,19 @@
       "message": "EXPIRY 23 DEC 2027 (500 rs)",
       "show_preview": false
     },
-
+      "86969234": {
+      "name": "SPORT NEPAL",
+      "active": true,
+      "message": "2k remnaing to pay",
+      "show_preview": false
+    },
+    "26115413": {
+      "name": "SPORT PARIVAR",
+      "active": true,
+      "message": "2k remnaing to pay",
+      "show_preview": false
+    },
+    
 
 
 
@@ -88,14 +100,6 @@
     },
     "50500211": {
       "name": "SORT KHABAR1",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "86969234": {
-      "name": "KUNAL SPORTS",
       "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
