@@ -43,20 +43,19 @@
       "message": "PERMANET",
       "show_preview": false
     },
-
-
-
-
-    
-    
     "28839104": {
       "name": "CodingDaDa",
-      "active": false,
-      "message": "450 PAYMENT, NEXT PAYMENT DATE 15 SEPTEMBER 2026",
-      "show_preview": false,
-      "html_file": "YUGSPORTS.html",
-      "preview_file": "YUG_SPORTS_PREVIEW.html"
+      "active": true,
+      "message": "ITS ME",
+      "show_preview": false
     },
+
+
+
+
+    
+    
+    
     "15182057": {
       "name": "Cricket Glow",
       "active": true,
