@@ -51,7 +51,7 @@
     
     "28839104": {
       "name": "CodingDaDa",
-      "active": true,
+      "active": false,
       "message": "450 PAYMENT, NEXT PAYMENT DATE 15 SEPTEMBER 2026",
       "show_preview": false,
       "html_file": "YUGSPORTS.html",
@@ -89,17 +89,17 @@
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "78774974": {
+    "787749": {
       "name": "KUNAL SPORTS",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "35874162": {
+    "358741": {
       "name": "RCB",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -113,23 +113,23 @@
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "26115413": {
+    "261153": {
       "name": "PARIVAR",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-     "86969234": {
+     "869692": {
       "name": "SPORTNEPAL",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "8793856602": {
+    "87938562": {
       "name": "CODING DADA ONLINE",
       "active": true,
       "message": "SUBSCRIBE CODING DADA ONLINE on youtube for Better Free Cricket scoreboard ",
@@ -145,9 +145,9 @@
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-     "68760726": {
+     "687606": {
       "name": "MANISH",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -171,7 +171,7 @@
     },
     "76936416": {
       "name": "CRICSPOKEN",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -244,7 +244,7 @@
     },
     "16228012": {
       "name": "MANISH SPORTS",
-      "active": true,
+      "active": false,
       "message": "NEXT PAYMENT 15 OCTOMBER 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
