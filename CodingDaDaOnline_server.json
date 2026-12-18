@@ -67,7 +67,12 @@
       "message": "2k remnaing to pay",
       "show_preview": false
     },
-    
+    "04090165": {
+      "name": "UTTAM SPORT",
+      "active": true,
+      "message": "PERMANENT",
+      "show_preview": false
+    },
 
 
 
@@ -282,14 +287,6 @@
       "show_preview": false,
       "html_file": "KAIRAV_BHAI.html",
       "preview_file": "KAIRAV_BHAI_PREVIEW.html"
-    },
-    "62592751": {
-      "name": "UTTAM",
-      "active": true,
-      "message": "YOU ARE MAN DUDE WORK HARD",
-      "show_preview": false,
-      "html_file": "SPORT_INFO_NPL.html",
-      "preview_file": "SPORT_INFO_NPL_PREVIEW.html"
     }
   }
 }
