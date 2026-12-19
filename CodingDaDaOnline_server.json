@@ -117,7 +117,7 @@
     },
     "358741": {
       "name": "RCB",
-      "active": false,
+      "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -133,7 +133,7 @@
     },
     "261153": {
       "name": "PARIVAR",
-      "active": false,
+      "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -141,7 +141,7 @@
     },
      "869692": {
       "name": "SPORTNEPAL",
-      "active": false,
+      "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -165,7 +165,7 @@
     },
      "687606": {
       "name": "MANISH",
-      "active": false,
+      "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -189,7 +189,7 @@
     },
     "76936416": {
       "name": "CRICSPOKEN",
-      "active": false,
+      "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
@@ -262,7 +262,7 @@
     },
     "16228012": {
       "name": "MANISH SPORTS",
-      "active": false,
+      "active": true,
       "message": "NEXT PAYMENT 15 OCTOMBER 2027 750 rs",
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
