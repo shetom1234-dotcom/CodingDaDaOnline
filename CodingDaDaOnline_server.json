@@ -57,13 +57,13 @@
     },
       "86969234": {
       "name": "SPORT NEPAL",
-      "active": true,
+      "active": false,
       "message": "2k remnaing to pay",
       "show_preview": false
     },
     "26115413": {
       "name": "SPORT PARIVAR",
-      "active": true,
+      "active": false,
       "message": "2k remnaing to pay",
       "show_preview": false
     },
