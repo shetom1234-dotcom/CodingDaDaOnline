@@ -79,9 +79,18 @@
       "message": "PERMANENT",
       "show_preview": false
     },
-
-
-
+    "65823319": {
+      "name": "Cricket Comment",
+      "active": true,
+      "message": [
+        "CRICKET COMMENT - EXPIRY: 18 JAN 2027 (₹500)",
+        "SPORT DHAMAKA DESIGN 1 - PERMANENT",
+        "SPORT DHAMAKA DESIGN 2 - EXPIRY: 27 JAN 2027 (₹300)",
+        "BK SPORTS - EXPIRY: 8 JAN 2027 (₹350)"
+      ],
+      "show_preview": false
+    },
+    
 
     
     
@@ -112,14 +121,6 @@
     },
     "358741": {
       "name": "RCB",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "65823319": {
-      "name": "Comment",
       "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
