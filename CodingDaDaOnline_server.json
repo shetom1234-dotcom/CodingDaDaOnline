@@ -108,6 +108,12 @@
       "message": "PERMANENT",
       "show_preview": false
     },
+      "25095325": {
+      "name": "CRICSPOKEN",
+      "active": true,
+      "message": "EXPIRY 1 FEB 2027 (500 rs)",
+      "show_preview": false
+    },
     
 
     
@@ -161,24 +167,8 @@
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
     },
-    "25095325": {
-      "name": "CricSpoken",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
     "76936416": {
       "name": "GOLDEN",
-      "active": true,
-      "message": "NEXT PAYMENT 1 January 2027 750 rs",
-      "show_preview": false,
-      "html_file": "CRICKET_GLOW.html.html",
-      "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "76936416": {
-      "name": "CRICSPOKEN",
       "active": true,
       "message": "NEXT PAYMENT 1 January 2027 750 rs",
       "show_preview": false,
@@ -265,14 +255,6 @@
       "show_preview": false,
       "html_file": "CRICKET_GLOW.html.html",
       "preview_file": "CRICKET_GLOW_P.html"
-    },
-    "59606369": {
-      "name": "CRICSPOKEN",
-      "active": true,
-      "message": "TUMARA LIYA EK MESSAGE BAHUT KAM KARWATA TU BHAGVAN TUMKO NARK DE HAHAHA",
-      "show_preview": false,
-      "html_file": "CRICSPOKEN.html.html",
-      "preview_file": "CRICSPOKEN.html_P.html"
     },
     "08036577": {
       "name": "UTV NEWS",
