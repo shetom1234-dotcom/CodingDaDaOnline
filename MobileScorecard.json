@@ -1,0 +1,20 @@
+{
+  "app": "CodingDaDaOnline",
+  "latest_version": "1.0",
+  "exe_url": "PASTE_NEW_CODINGDADAONLINE_EXE_URL_HERE",
+  "notes": "CodingDaDaOnline v1.0",
+  "devices": {
+    "29664768": {
+      "name": "ULTIMATE CRICKET WORLD",
+      "active": true,
+      "message": "EXPIRY DATE 5 FEB (700rs)",
+      "HTML": "BABASPORT.html"
+    },
+      "09486489": {
+      "name": "YUG SPORTS",
+      "active": true,
+      "message": "EXPIRY 17 FEB (500rs)",
+      "HTML": "CRICSPOKEN.html"
+    },
+  }
+}
