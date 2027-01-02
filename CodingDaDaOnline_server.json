@@ -20,20 +20,20 @@
      "44473096": {
       "name": "KAIRAV BHAI",
       "active": false,
-      "message": "EXPIRY DATE 1 JAN(700rs)",
+      "message": "EXPIRY DATE 1 JAN(500rs)",
       "show_preview": false
     },
     
       "23801925": {
       "name": "JUNNON",
       "active": true,
-      "message": "REFUND 3500 and expiry 1 january(450rs)",
+      "message": "EXPIRY DATE 1 JAN(450rs)",
       "show_preview": false
     },
 
       "76936416": {
       "name": "GOLDEN",
-      "active": true,
+      "active": false,
       "message": "EXPIRY 1 JAN 2027 (1000 rs)",
       "show_preview": false
     },
@@ -117,7 +117,7 @@
       "25095325": {
       "name": "VISHESH",
       "active": true,
-      "message": "",
+      "message": "EXPIRY 13 JAN 2027 (650 rs)",
       "show_preview": false
     },
       "20254383": {
