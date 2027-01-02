@@ -13,27 +13,27 @@
       "09486489": {
       "name": "YUG SPORTS",
       "active": true,
-      "message": "EXPIRY 17 FEB (500rs)",
+      "message": "EXPIRY 15 FEB (500rs)",
       "show_preview": false
     },
     
      "44473096": {
       "name": "KAIRAV BHAI",
-      "active": false,
-      "message": "EXPIRY DATE 1 JAN(500rs)",
+      "active": true,
+      "message": "EXPIRY DATE 1 FEB(500rs)",
       "show_preview": false
     },
     
       "23801925": {
       "name": "JUNNON",
       "active": true,
-      "message": "EXPIRY DATE 1 JAN(450rs)",
+      "message": "EXPIRY DATE 1 FEB(450rs)",
       "show_preview": false
     },
 
       "76936416": {
       "name": "GOLDEN",
-      "active": false,
+      "active": true,
       "message": "EXPIRY 1 JAN 2027 (1000 rs)",
       "show_preview": false
     },
