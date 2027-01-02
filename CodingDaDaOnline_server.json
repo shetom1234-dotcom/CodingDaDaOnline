@@ -144,6 +144,12 @@
       "message": "EXPIRY 2 FEB 2027 NEXT PAYMNET (500 rs)",
       "show_preview": false
     },
+      "76440169": {
+      "name": "BABA",
+      "active": true,
+      "message": "PERMANENT",
+      "show_preview": false
+    },
 
     
 
